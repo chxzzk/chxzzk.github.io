@@ -1,1 +1,214 @@
-ppppp
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game School - Sekolah E-Sport & Teknologi</title>
+  <style>
+    /* ==== GAYA DASAR ==== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0f172a, #020617);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(20, 20, 40, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    header h1 {
+      font-size: 1.6em;
+      color: #38bdf8;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* ==== HERO SECTION ==== */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: url('https://images.unsplash.com/photo-1613575773091-4bffbfc8f03c?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+      background-blend-mode: overlay;
+      background-color: rgba(0, 0, 0, 0.7);
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      color: #cbd5e1;
+      margin-bottom: 25px;
+    }
+
+    .hero button {
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #0ea5e9;
+      transform: scale(1.05);
+    }
+
+    /* ==== SECTION TENTANG ==== */
+    .about {
+      padding: 80px 20px;
+      text-align: center;
+      background: #0f172a;
+    }
+
+    .about h2 {
+      color: #38bdf8;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    /* ==== EKSTRAKURIKULER ==== */
+    .games {
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      background: linear-gradient(180deg, #020617, #0f172a);
+    }
+
+    .game-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid #38bdf8;
+      border-radius: 15px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .game-card:hover {
+      transform: translateY(-8px);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .game-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .game-card h3 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    /* ==== FOOTER ==== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+      border-top: 1px solid #38bdf8;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Game School</h1>
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#about">Tentang</a>
+      <a href="#games">Ekstrakurikuler</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Selamat Datang di Dunia Game Edukasi</h2>
+    <p>Menggabungkan teknologi, kreativitas, dan kompetisi dalam lingkungan sekolah.</p>
+    <button>Jelajahi Sekarang</button>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Tentang Kami</h2>
+    <p>
+      Game School adalah sekolah yang berfokus pada pengembangan bakat di bidang e-sport, desain game, dan teknologi.
+      Kami mengajarkan kolaborasi, strategi, dan kreativitas agar siswa siap menghadapi dunia digital modern.
+    </p>
+  </section>
+
+  <section class="games" id="games">
+    <div class="game-card">
+      <img src="https://images.unsplash.com/photo-1625656664626-3dfddefd4b2a?auto=format&fit=crop&w=700&q=60" alt="Esport">
+      <h3>E-Sport Club</h3>
+      <p>Latihan rutin, turnamen internal, dan pembinaan mental juara untuk gamer muda.</p>
+    </div>
+    <div class="game-card">
+      <img src="https://images.unsplash.com/photo-1609947017136-26f1f87e06dc?auto=format&fit=crop&w=700&q=60" alt="Coding Game">
+      <h3>Game Coding</h3>
+      <p>Belajar membuat game sendiri dengan Unity, Scratch, dan Python.</p>
+    </div>
+    <div class="game-card">
+      <img src="https://images.unsplash.com/photo-1613771404721-1d33c1a9a7a3?auto=format&fit=crop&w=700&q=60" alt="Design">
+      <h3>Desain Karakter</h3>
+      <p>Mengasah imajinasi dalam menciptakan karakter dan dunia game 3D yang menakjubkan.</p>
+    </div>
+    <div class="game-card">
+      <img src="https://images.unsplash.com/photo-1556125574-d7f27ec36a06?auto=format&fit=crop&w=700&q=60" alt="VR Game">
+      <h3>Virtual Reality</h3>
+      <p>Menjelajahi dunia virtual dengan teknologi terkini dan simulasi interaktif.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>📍 Alamat: Jl. Game Nation No.99, Jakarta</p>
+    <p>📧 Email: <a href="mailto:info@gameschool.id">info@gameschool.id</a></p>
+    <p>© 2025 Game School. All Rights Reserved.</p>
+  </footer>
+</body>
+  </html>
+  
